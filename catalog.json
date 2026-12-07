@@ -35,7 +35,7 @@
     "transport",
     "israel"
    ],
-   "min_dana": "10.0.0",
+   "min_dana": "10.7.0",
    "touches": {
     "hosts": [
      "rail-api.rail.co.il"
@@ -47,7 +47,7 @@
    "source": {
     "repo": "https://github.com/ronganam/dana-addon-israel-rail",
     "path": "israel_rail",
-    "ref": "cb31cadde4272509fca307ae623cac1787baa21d"
+    "ref": "aa80e7510933f29da57cef10f99b15b651dd2abb"
    }
   },
   {
