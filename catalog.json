@@ -27,7 +27,7 @@
   {
    "name": "israel_rail",
    "title": "Israel Railways",
-   "description": "Train times and live delays in chat and voice, your commute on Now, and alerts when a watched train is late.",
+   "description": "Train times and live delays in chat and voice, your commute on the day and followed by itself both ways, and alerts to board, change and get off or when a train is late.",
    "icon": "train-front",
    "author": "ronganam",
    "homepage": "https://github.com/ronganam/dana-addon-israel-rail",
@@ -35,7 +35,7 @@
     "transport",
     "israel"
    ],
-   "min_dana": "10.7.0",
+   "min_dana": "10.10.0",
    "touches": {
     "hosts": [
      "rail-api.rail.co.il"
@@ -47,7 +47,7 @@
    "source": {
     "repo": "https://github.com/ronganam/dana-addon-israel-rail",
     "path": "israel_rail",
-    "ref": "b4e251f58c68b751979c349ef4a035d4ac715b17"
+    "ref": "334c0debff6abe4d0273d82501be28c3317d3e5"
    }
   },
   {
