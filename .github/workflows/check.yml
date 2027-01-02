@@ -18,7 +18,7 @@ env:
   # The Dana commit entries are checked against. Bump it (a full commit hash) when Dana's
   # add-on framework changes, in a pull request of its own.
   DANA_REPO: ronganam/dana
-  DANA_REF: 679ffe47de6cf67f2713d70a08f8dce2a9f1a16d
+  DANA_REF: b99b215d5e9fa1dac35f5f6f7f5f093336a0985b
 
 jobs:
   entries:

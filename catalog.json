@@ -21,7 +21,7 @@
    "source": {
     "repo": "https://github.com/ronganam/dana",
     "path": "examples/addons/hello",
-    "ref": "2841637e4b90cac67b1c845c80b32277eda28e54"
+    "ref": "0cbe380e5014f44c6e669ec697834bfa4f64a67e"
    }
   },
   {
@@ -47,7 +47,7 @@
    "source": {
     "repo": "https://github.com/ronganam/dana-addon-israel-rail",
     "path": "israel_rail",
-    "ref": "334c0debff6abde4d0273d82501be28c3317d3e5"
+    "ref": "6fc6973c55aa817cea514d55c8521cd5c16ba0bf"
    }
   },
   {
@@ -83,7 +83,7 @@
    "source": {
     "repo": "https://github.com/ronganam/dana-addon-money-il",
     "path": "money_il",
-    "ref": "3ac563811a1875b04256ae05bc45ac122bf53834"
+    "ref": "b4d0465d2bfd50fa7265ba88016714ebc6d598c4"
    }
   }
  ]
